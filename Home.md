@@ -14,7 +14,8 @@
 1. pair-up
 1. fork
 1. clone
-1. branch
+1. branch, checkout
 1. changes/add/commit
 1. PR
 1. merge
+1. pull
